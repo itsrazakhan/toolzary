@@ -1,0 +1,1375 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Favicons -->
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicons/favicon-16x16.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="48x48" href="/assets/favicons/favicon-48x48.png">
+
+    <!-- Apple Touch Icon -->
+    
+
+    <!-- PWA / Android -->
+    <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicons/favicon-192x192.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="/assets/favicons/favicon-512x512.png">
+
+    <!-- SVG favicon -->
+    <link rel="icon" type="image/svg+xml" href="/assets/favicons/favicon-512x512.svg">
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <!-- Primary SEO -->
+    <title>Age Calculator - Calculate Your Exact Age | Toolzary</title>
+
+    <meta
+        name="description"
+        content="Calculate your exact age in years, months, and days with Toolzary's free Age Calculator. Supports leap years, different month lengths, and birthday countdown."
+    >
+
+    <meta
+        name="author"
+        content="Toolzary"
+    >
+
+    <meta
+        name="robots"
+        content="index, follow"
+    >
+
+    <link
+        rel="canonical"
+        href="https://toolzary.netlify.app/tools/age-calculator/"
+    >
+
+    <!-- Open Graph -->
+    <meta
+        property="og:type"
+        content="website"
+    >
+
+    <meta
+        property="og:title"
+        content="Age Calculator - Calculate Your Exact Age | Toolzary"
+    >
+
+    <meta
+        property="og:description"
+        content="Calculate your exact age in years, months, and days with Toolzary's free online Age Calculator."
+    >
+
+    <meta
+        property="og:url"
+        content="https://toolzary.netlify.app/tools/age-calculator/"
+    >
+
+    <meta
+        property="og:site_name"
+        content="Toolzary"
+    >
+
+    <meta
+        property="og:locale"
+        content="en_US"
+    >
+
+    <meta
+        property="og:image"
+        content="https://toolzary.netlify.app/assets/images/og/age-calculator.svg"
+    >
+
+    <meta
+        property="og:image:alt"
+        content="Toolzary Age Calculator"
+    >
+
+    <!-- Twitter / X -->
+    <meta
+        name="twitter:card"
+        content="summary_large_image"
+    >
+
+    <meta
+        name="twitter:title"
+        content="Age Calculator - Calculate Your Exact Age | Toolzary"
+    >
+
+    <meta
+        name="twitter:description"
+        content="Calculate your exact age in years, months, and days with leap year support and birthday countdown."
+    >
+
+    <meta
+        name="twitter:image"
+        content="https://toolzary.netlify.app/assets/images/og/age-calculator.svg"
+    >
+
+    <meta
+        name="twitter:image:alt"
+        content="Toolzary Age Calculator"
+    >
+
+    <!-- Icons -->
+    
+
+    
+
+    <!-- Styles -->
+    <link
+        rel="stylesheet"
+        href="/assets/css/style.css"
+    >
+
+    <link
+        rel="stylesheet"
+        href="/assets/css/tool-page.css"
+    >
+
+    <link
+        rel="stylesheet"
+        href="/assets/css/tools/age-calculator.css"
+    >
+
+    <!-- Scripts -->
+    <script
+        defer
+        src="/assets/js/script.js"
+    ></script>
+
+    <script
+        defer
+        src="/assets/js/footer.js"
+    ></script>
+
+    <script
+        defer
+        src="/assets/js/tools/age-calculator.js"
+    ></script>
+
+    <!-- WebApplication Schema -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Age Calculator",
+        "url": "https://toolzary.netlify.app/tools/age-calculator/",
+        "description": "Free online age calculator that calculates exact age in years, months, and days with leap year support and a birthday countdown.",
+        "applicationCategory": "UtilityApplication",
+        "operatingSystem": "All",
+        "inLanguage": "en",
+        "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+        }
+    }
+    </script>
+
+    <!-- Breadcrumb Schema -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://toolzary.netlify.app/"
+            },
+            {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Tools",
+                "item": "https://toolzary.netlify.app/tools/"
+            },
+            {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Age Calculator",
+                "item": "https://toolzary.netlify.app/tools/age-calculator/"
+            }
+        ]
+    }
+    </script>
+
+</head>
+<body>
+<!-- ================= HEADER ================= -->
+<header class="site-header" id="siteHeader">
+
+    <!-- Logo -->
+    <a href="/" class="logo" aria-label="Toolzary Home">
+        <img
+            src="/assets/logos/logo.svg"
+            alt="Toolzary"
+            width="36"
+            height="36"
+        >
+        <span>Toolzary</span>
+    </a>
+
+
+    <!-- ================= TOOL SEARCH ================= -->
+    <form
+        class="search-wrapper"
+        action="/search/"
+        method="get"
+        role="search"
+    >
+
+        <label
+            for="toolSearch"
+            class="sr-only"
+        >
+            Search tools
+        </label>
+
+        <div class="search-wrapper-box">
+
+            <svg
+                class="search-icon"
+                aria-hidden="true"
+                focusable="false"
+                width="22"
+                height="22"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+            >
+                <circle
+                    cx="11"
+                    cy="11"
+                    r="8"
+                ></circle>
+
+                <line
+                    x1="21"
+                    y1="21"
+                    x2="16.65"
+                    y2="16.65"
+                ></line>
+            </svg>
+
+            <input
+                id="toolSearch"
+                class="toolSearch"
+                name="query"
+                type="search"
+                placeholder="Search tools..."
+                autocomplete="off"
+                enterkeyhint="search"
+                spellcheck="false"
+                required
+            >
+
+            <button
+                class="search-button-small"
+                type="submit"
+                aria-label="Search tools"
+            >
+                Search
+            </button>
+
+        </div>
+
+    </form>
+
+
+    <!-- ================= MOBILE MENU BUTTON ================= -->
+    <button
+        class="mobile-menu-toggle"
+        id="mobileMenuToggle"
+        type="button"
+        aria-label="Open menu"
+        aria-expanded="false"
+        aria-controls="mobileMenu"
+    >
+
+        <img
+            src="/assets/icons/others/menu.svg"
+            alt=""
+            width="26"
+            height="26"
+            class="menu-open-icon"
+        >
+
+        <img
+            src="/assets/icons/others/plus.svg"
+            alt=""
+            width="26"
+            height="26"
+            class="menu-close-icon"
+        >
+
+    </button>
+
+
+    <!-- ================= DESKTOP NAVIGATION ================= -->
+    <nav
+        class="desktop-nav"
+        aria-label="Main navigation"
+    >
+
+        <a href="/tools">
+            Tools
+        </a>
+
+        <a href="/tools/categories">
+            Tool Categories
+        </a>
+
+        <a href="/about">
+            About
+        </a>
+
+        <a href="/contact">
+            Contact
+        </a>
+
+        <button
+            id="darkToggle"
+            class="theme-toggle"
+            type="button"
+            aria-label="Toggle dark mode"
+        >
+
+            <img
+                src="/assets/icons/others/moon.svg"
+                alt=""
+                width="24"
+                height="24"
+                class="themeIcon"
+            >
+
+        </button>
+
+    </nav>
+
+
+    <!-- =================================================
+         FULL SCREEN MOBILE MENU
+    ================================================== -->
+    <div
+        class="mobile-menu"
+        id="mobileMenu"
+        aria-hidden="true"
+    >
+
+        <div class="mobile-menu-inner">
+
+
+            <!-- Mobile Search -->
+            <form
+                class="search-wrapper mobile-search"
+                action="/search/"
+                method="get"
+                role="search"
+            >
+
+                <label
+                    for="mobileToolSearch"
+                    class="sr-only"
+                >
+                    Search tools
+                </label>
+
+                <div class="search-wrapper-box">
+
+                    <svg
+                        class="search-icon"
+                        aria-hidden="true"
+                        focusable="false"
+                        width="22"
+                        height="22"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                    >
+
+                        <circle
+                            cx="11"
+                            cy="11"
+                            r="8"
+                        ></circle>
+
+                        <line
+                            x1="21"
+                            y1="21"
+                            x2="16.65"
+                            y2="16.65"
+                        ></line>
+
+                    </svg>
+
+                    <input
+                        id="mobileToolSearch"
+                        class="toolSearch"
+                        name="query"
+                        type="search"
+                        placeholder="Search tools..."
+                        autocomplete="off"
+                        enterkeyhint="search"
+                        spellcheck="false"
+                        required
+                    >
+
+                    <button
+                        class="search-button-small"
+                        type="submit"
+                        aria-label="Search tools"
+                    >
+                        Search
+                    </button>
+
+                </div>
+
+            </form>
+
+
+            <!-- Mobile Navigation -->
+            <nav
+                class="mobile-nav"
+                aria-label="Mobile navigation"
+            >
+
+                <a href="/tools">
+                    <span>Tools</span>
+
+                    <img
+                        src="/assets/icons/others/chevron-down.svg"
+                        alt=""
+                    >
+                </a>
+
+                <a href="/tools/categories">
+                    <span>Tool Categories</span>
+
+                    <img
+                        src="/assets/icons/others/chevron-down.svg"
+                        alt=""
+                    >
+                </a>
+
+                <a href="/about">
+                    <span>About</span>
+
+                    <img
+                        src="/assets/icons/others/chevron-down.svg"
+                        alt=""
+                    >
+                </a>
+
+                <a href="/contact">
+                    <span>Contact</span>
+
+                    <img
+                        src="/assets/icons/others/chevron-down.svg"
+                        alt=""
+                    >
+                </a>
+
+            </nav>
+
+
+            <!-- Mobile Bottom Controls -->
+            <div class="mobile-menu-bottom">
+
+                <div class="mobile-menu-tagline">
+
+                    <strong>Toolzary</strong>
+
+                    <span>
+                        Free tools. Simple. Fast.
+                    </span>
+
+                </div>
+
+
+                <button
+                    class="mobile-theme-toggle darkToggle"
+                    type="button"
+                    aria-label="Toggle dark mode"
+                >
+
+                    <span class="mobile-theme-label">
+                        Dark Mode
+                    </span>
+
+                    <img
+                        src="/assets/icons/others/moon.svg"
+                        alt=""
+                        width="22"
+                        height="22"
+                        class="mobileThemeIcon"
+                    >
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</header>
+<main class="tool-page">
+
+
+<!-- =========================
+     TOOL HERO
+========================= -->
+
+<section class="hero tool-hero">
+
+<div class="container">
+
+
+<div class="tool-hero-icon">
+
+<img
+src="/assets/icons/tool-icons/age-calculator.svg"
+alt="Age Calculator"
+>
+
+</div>
+
+
+
+<h1>
+Age Calculator
+</h1>
+
+
+
+<p>
+Calculate your exact age in years, months, and days instantly with accurate calendar calculations.
+</p>
+
+
+
+
+<div class="tool-tags">
+
+<span>
+Calculators
+</span>
+
+<span>
+Free
+</span>
+
+<span>
+Online
+</span>
+
+</div>
+
+
+
+</div>
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- =========================
+     TOOL APPLICATION
+========================= -->
+
+
+<section class="section">
+
+
+<div class="container">
+
+
+<div class="tool-panel">
+
+
+<!--
+    ONLY THIS AREA IS OWNED BY THE TOOL
+
+    Example:
+
+    age-calculator.js
+        creates date inputs
+
+    char-counter.js
+        creates textarea
+
+    image-resizer.js
+        creates upload interface
+
+-->
+
+
+<div id="tool-app">
+
+
+</div>
+
+
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- =========================
+     ABOUT TOOL
+========================= -->
+
+
+<section class="section">
+
+
+<div class="container">
+
+
+<div class="section-title">
+
+
+<h2>
+About Age Calculator
+</h2>
+
+
+</div>
+
+
+
+
+<article class="tool-info-card">
+
+
+<p>
+
+Toolzary's Age Calculator is a free online tool that helps you calculate your exact age in years, months, and days based on your date of birth. Simply enter your birth date, and the calculator instantly provides accurate results using reliable calendar calculations.
+
+</p>
+
+<p>
+
+The tool automatically considers different month lengths and leap years to give precise age calculations. It also includes a birthday countdown feature that shows the remaining time until your next birthday.
+
+</p>
+
+<p>
+
+Whether you want to check your own age, calculate someone's age, or explore age details for historical dates, Toolzary's Age Calculator provides fast, accurate, and easy-to-use results directly in your browser without registration or installation.
+
+</p>
+
+
+</article>
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- =========================
+     HOW TO USE
+========================= -->
+
+<section class="section">
+
+    <div class="container features">
+
+        <div class="section-title">
+
+            <h2>
+                How To Use
+            </h2>
+
+        </div>
+
+        <div class="feature-grid">
+
+            <article class="feature-card">
+
+                <div class="feature-icon">
+
+                    <svg width="40" height="40" viewBox="0 0 48 48" fill="none">
+
+                        <circle cx="24" cy="24" r="20" fill="#4f46e5"/>
+
+                        <text x="24" y="30"
+                              text-anchor="middle"
+                              font-size="18"
+                              font-weight="700"
+                              fill="#fff"
+                              font-family="Arial, sans-serif">
+                            1
+                        </text>
+
+                    </svg>
+
+                </div>
+
+                <h3>
+                    Enter Your Date Of Birth
+                </h3>
+
+                <p>
+                    Enter your Date of birth manually or select it through the calendar provided in the input field. 
+                </p>
+
+            </article>
+
+            <article class="feature-card">
+
+                <div class="feature-icon">
+
+                    <svg width="40" height="40" viewBox="0 0 48 48" fill="none">
+
+                        <circle cx="24" cy="24" r="20" fill="#4f46e5"/>
+
+                        <text x="24" y="30"
+                              text-anchor="middle"
+                              font-size="18"
+                              font-weight="700"
+                              fill="#fff"
+                              font-family="Arial, sans-serif">
+                            2
+                        </text>
+
+                    </svg>
+
+                </div>
+
+                <h3>
+                    Click on Button
+                </h3>
+
+                <p>
+                    Click on calculate exact age button and let our calculator calculate your exact age.
+                </p>
+
+            </article>
+
+            <article class="feature-card">
+
+                <div class="feature-icon">
+
+                    <svg width="40" height="40" viewBox="0 0 48 48" fill="none">
+
+                        <circle cx="24" cy="24" r="20" fill="#4f46e5"/>
+
+                        <text x="24" y="30"
+                              text-anchor="middle"
+                              font-size="18"
+                              font-weight="700"
+                              fill="#fff"
+                              font-family="Arial, sans-serif">
+                            3
+                        </text>
+
+                    </svg>
+
+                </div>
+
+                <h3>
+                    Get Results
+                </h3>
+
+                <p>
+                    Get results in seconds.
+                </p>
+
+            </article>
+            
+        </div>
+
+    </div>
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- =========================
+     FEATURES
+========================= -->
+
+<section class="section features">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <h2>
+                Features
+            </h2>
+
+        </div>
+
+        <div class="feature-grid">
+
+
+            <article class="feature-card">
+
+                <div class="feature-icon">
+
+                    <img
+                    height="40"
+                    width="40"
+                    loading="lazy"
+                    src="/assets/icons/others/zap.svg"
+                    alt="Instant calculation">
+
+                </div>
+
+                <h3>
+                    Instant Age Calculation
+                </h3>
+
+                <p>
+                    Calculate your exact age in years, months, and days instantly using your date of birth.
+                </p>
+
+            </article>
+
+
+
+            <article class="feature-card">
+
+                <div class="feature-icon">
+
+                    <img 
+                    height="40px"
+                    width="40px"
+                    loading="lazy"
+                    alt=""
+                    src="/assets/icons/others/calendar.svg">
+                </div>
+
+                <h3>
+                    Leap Year Support
+                </h3>
+
+                <p>
+                    Uses accurate calendar calculations to handle leap years and different month lengths correctly.
+                </p>
+
+            </article>
+
+
+
+            <article class="feature-card">
+
+                <div class="feature-icon">
+
+                    <img
+                    height="40px"
+                    width="40px"
+                    loading="lazy"
+                    alt=""
+                    src="/assets/icons/others/clock-3.svg">
+
+                </div>
+
+                <h3>
+                    Birthday Countdown
+                </h3>
+
+                <p>
+                    Track the remaining days, hours, minutes, and seconds until your next birthday.
+                </p>
+
+            </article>
+
+
+
+            <article class="feature-card">
+
+                <div class="feature-icon">
+
+                    <img 
+                    height="40px"
+                    width="40px"
+                    loading="lazy"
+                    alt=""
+                    src="/assets/icons/others/shield-check.svg">
+
+                </div>
+
+                <h3>
+                    Privacy Friendly
+                </h3>
+
+                <p>
+                    Your date of birth is processed securely in your browser without uploading personal information.
+                </p>
+
+            </article>
+
+
+
+            <article class="feature-card">
+
+                <div class="feature-icon">
+
+                    <img
+                    height="40px"
+                    width="40px"
+                    loading="lazy"
+                    alt=""
+                    src="/assets/icons/others/monitor-smartphone.svg">
+
+                </div>
+
+                <h3>
+                    Works Everywhere
+                </h3>
+
+                <p>
+                    Use the calculator on desktop, tablet, and mobile devices with any modern browser.
+                </p>
+
+            </article>
+
+
+
+            <article class="feature-card">
+
+                <div class="feature-icon">
+
+                   <img
+                   height="40px"
+                   width="40px"
+                   loading="lazy"
+                   alt=""
+                   src="/assets/icons/others/circle-check-big.svg">
+
+                </div>
+
+                <h3>
+                    Accurate Results
+                </h3>
+
+                <p>
+                    Get reliable age calculations based on real calendar rules for precise results.
+                </p>
+
+            </article>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- =========================
+     FAQ
+========================= -->
+
+<section class="section">
+
+<div class="container">
+
+
+<div class="section-title">
+
+<h2>
+Frequently Asked Questions
+</h2>
+
+</div>
+
+
+
+<div class="faq-list">
+
+
+
+<!-- FAQ 1 -->
+
+<div class="faq-item">
+
+<button class="faq-question">
+
+<span>
+How does the age calculator work?
+</span>
+
+<img
+class="faq-icon"
+src="/assets/icons/others/chevron-down.svg"
+alt=""
+width="20"
+height="20"
+>
+
+</button>
+
+
+<div class="faq-answer">
+
+<p>
+The age calculator compares your date of birth with the current date to calculate your exact age in years, months, and days. It uses accurate calendar calculations to provide reliable results instantly.
+</p>
+
+</div>
+
+</div>
+
+
+
+
+<!-- FAQ 2 -->
+
+<div class="faq-item">
+
+<button class="faq-question">
+
+<span>
+Does the calculator support leap years?
+</span>
+
+<img
+class="faq-icon"
+src="/assets/icons/others/chevron-down.svg"
+alt=""
+width="20"
+height="20"
+>
+
+</button>
+
+
+<div class="faq-answer">
+
+<p>
+Yes. The calculator automatically handles leap years and different month lengths to provide accurate age calculations.
+</p>
+
+</div>
+
+</div>
+
+
+
+
+<!-- FAQ 3 -->
+
+<div class="faq-item">
+
+<button class="faq-question">
+
+<span>
+What information do I need to calculate my age?
+</span>
+
+<img
+class="faq-icon"
+src="/assets/icons/others/chevron-down.svg"
+alt=""
+width="20"
+height="20"
+>
+
+</button>
+
+
+<div class="faq-answer">
+
+<p>
+You only need to select your date of birth. The tool calculates your current age automatically based on today's date.
+</p>
+
+</div>
+
+</div>
+
+
+
+
+<!-- FAQ 4 -->
+
+<div class="faq-item">
+
+<button class="faq-question">
+
+<span>
+Can I calculate someone else's age?
+</span>
+
+<img
+class="faq-icon"
+src="/assets/icons/others/chevron-down.svg"
+alt=""
+width="20"
+height="20"
+>
+
+</button>
+
+
+<div class="faq-answer">
+
+<p>
+Yes. You can enter any valid birth date to calculate the age of another person, family member, friend, or historical figure.
+</p>
+
+</div>
+
+</div>
+
+
+
+
+<!-- FAQ 5 -->
+
+<div class="faq-item">
+
+<button class="faq-question">
+
+<span>
+How does the birthday countdown work?
+</span>
+
+<img
+class="faq-icon"
+src="/assets/icons/others/chevron-down.svg"
+alt=""
+width="20"
+height="20"
+>
+
+</button>
+
+
+<div class="faq-answer">
+
+<p>
+After calculating your age, the tool displays the remaining time until your next birthday, including days, hours, minutes, and seconds.
+</p>
+
+</div>
+
+</div>
+
+
+
+
+<!-- FAQ 6 -->
+
+<div class="faq-item">
+
+<button class="faq-question">
+
+<span>
+Is my date of birth stored anywhere?
+</span>
+
+<img
+class="faq-icon"
+src="/assets/icons/others/chevron-down.svg"
+alt=""
+width="20"
+height="20"
+>
+
+</button>
+
+
+<div class="faq-answer">
+
+<p>
+No. Your date of birth is processed directly in your browser and is not uploaded or stored on any server.
+</p>
+
+</div>
+
+</div>
+
+
+
+
+<!-- FAQ 7 -->
+
+<div class="faq-item">
+
+<button class="faq-question">
+
+<span>
+Can I calculate age for historical dates?
+</span>
+
+<img
+class="faq-icon"
+src="/assets/icons/others/chevron-down.svg"
+alt=""
+width="20"
+height="20"
+>
+
+</button>
+
+
+<div class="faq-answer">
+
+<p>
+Yes. The calculator can process older dates and calculate ages using standard calendar rules.
+</p>
+
+</div>
+
+</div>
+
+
+
+
+<!-- FAQ 8 -->
+
+<div class="faq-item">
+
+<button class="faq-question">
+
+<span>
+What happens if I enter a future birth date?
+</span>
+
+<img
+class="faq-icon"
+src="/assets/icons/others/chevron-down.svg"
+alt=""
+width="20"
+height="20"
+>
+
+</button>
+
+
+<div class="faq-answer">
+
+<p>
+A future birth date is not valid for age calculation, so the tool will show an error message asking you to enter a valid past date.
+</p>
+
+</div>
+
+</div>
+
+
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+<!-- =========================
+     RELATED TOOLS
+========================= -->
+
+
+<section class="section">
+
+
+<div class="container">
+
+
+<div class="section-title">
+
+
+<h2>
+Related Tools
+</h2>
+
+
+<a href="/tools">
+View All
+</a>
+
+
+</div>
+
+
+
+
+
+<div class="tools-grid relatedTools">
+
+
+<!-- existing .tool-card generated here -->
+
+
+</div>
+
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+</main>
+<footer id="site-footer">
+    <!-- Loaded by footer.js -->
+</footer>
+</body>
+</html>

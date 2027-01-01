@@ -1,0 +1,319 @@
+<header class="site-header" id="siteHeader">
+
+    <!-- Logo -->
+    <a href="/" class="logo" aria-label="Toolzary Home">
+        <img
+            src="/assets/logos/logo.svg"
+            alt="Toolzary"
+            width="36"
+            height="36"
+        >
+        <span>Toolzary</span>
+    </a>
+
+
+    <!-- ================= TOOL SEARCH ================= -->
+    <form
+        class="search-wrapper"
+        action="/search/"
+        method="get"
+        role="search"
+    >
+
+        <label
+            for="toolSearch"
+            class="sr-only"
+        >
+            Search tools
+        </label>
+
+        <div class="search-wrapper-box">
+
+            <svg
+                class="search-icon"
+                aria-hidden="true"
+                focusable="false"
+                width="22"
+                height="22"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+            >
+                <circle
+                    cx="11"
+                    cy="11"
+                    r="8"
+                ></circle>
+
+                <line
+                    x1="21"
+                    y1="21"
+                    x2="16.65"
+                    y2="16.65"
+                ></line>
+            </svg>
+
+            <input
+                id="toolSearch"
+                class="toolSearch"
+                name="query"
+                type="search"
+                placeholder="Search tools..."
+                autocomplete="off"
+                enterkeyhint="search"
+                spellcheck="false"
+                required
+            >
+
+            <button
+                class="search-button-small"
+                type="submit"
+                aria-label="Search tools"
+            >
+                Search
+            </button>
+
+        </div>
+
+    </form>
+
+
+    <!-- ================= MOBILE MENU BUTTON ================= -->
+    <button
+        class="mobile-menu-toggle"
+        id="mobileMenuToggle"
+        type="button"
+        aria-label="Open menu"
+        aria-expanded="false"
+        aria-controls="mobileMenu"
+    >
+
+        <img
+            src="/assets/icons/others/menu.svg"
+            alt=""
+            width="26"
+            height="26"
+            class="menu-open-icon"
+        >
+
+        <img
+            src="/assets/icons/others/plus.svg"
+            alt=""
+            width="26"
+            height="26"
+            class="menu-close-icon"
+        >
+
+    </button>
+
+
+    <!-- ================= DESKTOP NAVIGATION ================= -->
+    <nav
+        class="desktop-nav"
+        aria-label="Main navigation"
+    >
+
+        <a href="/tools">
+            Tools
+        </a>
+
+        <a href="/tools/categories">
+            Tool Categories
+        </a>
+
+        <a href="/about">
+            About
+        </a>
+
+        <a href="/contact">
+            Contact
+        </a>
+
+        <button
+            id="darkToggle"
+            class="theme-toggle"
+            type="button"
+            aria-label="Toggle dark mode"
+        >
+
+            <img
+                src="/assets/icons/others/moon.svg"
+                alt=""
+                width="24"
+                height="24"
+                class="themeIcon"
+            >
+
+        </button>
+
+    </nav>
+
+
+    <!-- =================================================
+         FULL SCREEN MOBILE MENU
+    ================================================== -->
+    <div
+        class="mobile-menu"
+        id="mobileMenu"
+        aria-hidden="true"
+    >
+
+        <div class="mobile-menu-inner">
+
+
+            <!-- Mobile Search -->
+            <form
+                class="search-wrapper mobile-search"
+                action="/search/"
+                method="get"
+                role="search"
+            >
+
+                <label
+                    for="mobileToolSearch"
+                    class="sr-only"
+                >
+                    Search tools
+                </label>
+
+                <div class="search-wrapper-box">
+
+                    <svg
+                        class="search-icon"
+                        aria-hidden="true"
+                        focusable="false"
+                        width="22"
+                        height="22"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                    >
+
+                        <circle
+                            cx="11"
+                            cy="11"
+                            r="8"
+                        ></circle>
+
+                        <line
+                            x1="21"
+                            y1="21"
+                            x2="16.65"
+                            y2="16.65"
+                        ></line>
+
+                    </svg>
+
+                    <input
+                        id="mobileToolSearch"
+                        class="toolSearch"
+                        name="query"
+                        type="search"
+                        placeholder="Search tools..."
+                        autocomplete="off"
+                        enterkeyhint="search"
+                        spellcheck="false"
+                        required
+                    >
+
+                    <button
+                        class="search-button-small"
+                        type="submit"
+                        aria-label="Search tools"
+                    >
+                        Search
+                    </button>
+
+                </div>
+
+            </form>
+
+
+            <!-- Mobile Navigation -->
+            <nav
+                class="mobile-nav"
+                aria-label="Mobile navigation"
+            >
+
+                <a href="/tools">
+                    <span>Tools</span>
+
+                    <img
+                        src="/assets/icons/others/chevron-down.svg"
+                        alt=""
+                    >
+                </a>
+
+                <a href="/tools/categories">
+                    <span>Tool Categories</span>
+
+                    <img
+                        src="/assets/icons/others/chevron-down.svg"
+                        alt=""
+                    >
+                </a>
+
+                <a href="/about">
+                    <span>About</span>
+
+                    <img
+                        src="/assets/icons/others/chevron-down.svg"
+                        alt=""
+                    >
+                </a>
+
+                <a href="/contact">
+                    <span>Contact</span>
+
+                    <img
+                        src="/assets/icons/others/chevron-down.svg"
+                        alt=""
+                    >
+                </a>
+
+            </nav>
+
+
+            <!-- Mobile Bottom Controls -->
+            <div class="mobile-menu-bottom">
+
+                <div class="mobile-menu-tagline">
+
+                    <strong>Toolzary</strong>
+
+                    <span>
+                        Free tools. Simple. Fast.
+                    </span>
+
+                </div>
+
+
+                <button
+                    class="mobile-theme-toggle darkToggle"
+                    type="button"
+                    aria-label="Toggle dark mode"
+                >
+
+                    <span class="mobile-theme-label">
+                        Dark Mode
+                    </span>
+
+                    <img
+                        src="/assets/icons/others/moon.svg"
+                        alt=""
+                        width="22"
+                        height="22"
+                        class="mobileThemeIcon"
+                    >
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</header>

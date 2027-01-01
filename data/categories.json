@@ -1,0 +1,26 @@
+{
+  "calculators": {
+    "name": "Calculators",
+    "desc": "Straightforward calculators for everyday and academic tasks.",
+    "icon": "/assets/icons/category-icons/calculator.svg",
+    "featured": true,
+    "showOnHomepage": true,
+    "publishDate": "2026-12-30"
+  },
+  "education-tools": {
+    "name": "Study Tools",
+    "desc": "Practical tools for grades, attendance, and exam planning.",
+    "icon": "/assets/icons/category-icons/education.svg",
+    "featured": true,
+    "showOnHomepage": true,
+    "publishDate": "2026-12-30"
+  },
+  "pdf-tools": {
+    "name": "PDF Tools",
+    "desc": "Manage PDF documents locally in your browser.",
+    "icon": "/assets/icons/category-icons/pdf.svg",
+    "featured": true,
+    "showOnHomepage": true,
+    "publishDate": "2026-12-30"
+  }
+}

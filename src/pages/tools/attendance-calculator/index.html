@@ -1,0 +1,998 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Favicons -->
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicons/favicon-16x16.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="48x48" href="/assets/favicons/favicon-48x48.png">
+
+    <!-- Apple Touch Icon -->
+    
+
+    <!-- PWA / Android -->
+    <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicons/favicon-192x192.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="/assets/favicons/favicon-512x512.png">
+
+    <!-- SVG favicon -->
+    <link rel="icon" type="image/svg+xml" href="/assets/favicons/favicon-512x512.svg">
+
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+
+    <!-- Primary SEO -->
+
+    <title>Attendance Calculator - Calculate Attendance Percentage | Toolzary</title>
+
+    <meta
+        name="description"
+        content="Calculate your attendance percentage, classes needed to reach your target, and maximum allowed absences with Toolzary's free Attendance Calculator."
+    >
+
+    <meta
+        name="author"
+        content="Toolzary"
+    >
+
+    <meta
+        name="robots"
+        content="index, follow"
+    >
+
+    <link
+        rel="canonical"
+        href="https://toolzary.netlify.app/tools/attendance-calculator/"
+    >
+
+    <!-- Open Graph -->
+
+    <meta
+        property="og:type"
+        content="website"
+    >
+
+    <meta
+        property="og:title"
+        content="Attendance Calculator - Calculate Attendance Percentage | Toolzary"
+    >
+
+    <meta
+        property="og:description"
+        content="Calculate your attendance percentage, classes needed to reach your target, and maximum allowed absences with Toolzary's free online Attendance Calculator."
+    >
+
+    <meta
+        property="og:url"
+        content="https://toolzary.netlify.app/tools/attendance-calculator/"
+    >
+
+    <meta
+        property="og:site_name"
+        content="Toolzary"
+    >
+
+    <meta
+        property="og:locale"
+        content="en_US"
+    >
+
+    <meta
+        property="og:image"
+        content="https://toolzary.netlify.app/assets/images/og/attendance-calculator.svg"
+    >
+
+    <meta
+        property="og:image:alt"
+        content="Toolzary Attendance Calculator"
+    >
+
+    <!-- Twitter / X -->
+
+    <meta
+        name="twitter:card"
+        content="summary_large_image"
+    >
+
+    <meta
+        name="twitter:title"
+        content="Attendance Calculator - Calculate Attendance Percentage | Toolzary"
+    >
+
+    <meta
+        name="twitter:description"
+        content="Calculate your attendance percentage, classes needed to reach your target, and maximum allowed absences with Toolzary's free Attendance Calculator."
+    >
+
+    <meta
+        name="twitter:image"
+        content="https://toolzary.netlify.app/assets/images/og/attendance-calculator.svg"
+    >
+
+    <meta
+        name="twitter:image:alt"
+        content="Toolzary Attendance Calculator"
+    >
+
+    <!-- Icons -->
+
+    
+
+    
+
+    <!-- Styles -->
+
+    <link
+        rel="stylesheet"
+        href="/assets/css/style.css"
+    >
+
+    <link
+        rel="stylesheet"
+        href="/assets/css/tool-page.css"
+    >
+
+    <link
+        rel="stylesheet"
+        href="/assets/css/tools/attendance-calculator.css"
+    >
+
+    <!-- Scripts -->
+
+    <script
+        defer
+        src="/assets/js/script.js"
+    ></script>
+
+    <script
+        defer
+        src="/assets/js/footer.js"
+    ></script>
+
+    <script
+        defer
+        src="/assets/js/tools/attendance-calculator.js"
+    ></script>
+
+    <!-- WebApplication Schema -->
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Attendance Calculator",
+        "url": "https://toolzary.netlify.app/tools/attendance-calculator/",
+        "description": "Free online attendance calculator that calculates attendance percentage, classes needed to reach a target, and maximum allowed absences.",
+        "applicationCategory": "EducationalApplication",
+        "operatingSystem": "All",
+        "inLanguage": "en",
+        "browserRequirements": "Requires JavaScript",
+        "isAccessibleForFree": true,
+        "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+        },
+        "publisher": {
+            "@type": "Organization",
+            "name": "Toolzary",
+            "url": "https://toolzary.netlify.app/"
+        }
+    }
+    </script>
+
+    <!-- Breadcrumb Schema -->
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://toolzary.netlify.app/"
+            },
+            {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Tools",
+                "item": "https://toolzary.netlify.app/tools/"
+            },
+            {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Attendance Calculator",
+                "item": "https://toolzary.netlify.app/tools/attendance-calculator/"
+            }
+        ]
+    }
+    </script>
+
+</head>
+<body>
+<!-- ================= HEADER ================= -->
+<!-- @include: headers/tool-attendance.html -->
+<main class="tool-page">
+
+
+<!-- =========================
+     TOOL HERO
+========================= -->
+
+<section class="hero tool-hero">
+
+<div class="container">
+
+
+<div class="tool-hero-icon">
+
+<img
+src="/assets/icons/tool-icons/attendance-calculator.svg"
+alt="Attendance Calculator"
+>
+
+</div>
+
+
+
+<h1>
+Attendance Calculator
+</h1>
+
+
+
+<p>
+Calculate your attendance percentage, track attendance status, and find classes required to reach your target.
+</p>
+
+
+
+
+<div class="tool-tags">
+
+<span>
+Education Tools
+</span>
+
+<span>
+Free
+</span>
+
+<span>
+Online
+</span>
+
+</div>
+
+
+
+</div>
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- =========================
+     TOOL APPLICATION
+========================= -->
+
+
+<section class="section">
+
+
+<div class="container">
+
+
+<div class="tool-panel">
+
+
+<!--
+    ONLY THIS AREA IS OWNED BY THE TOOL
+
+    Example:
+
+    age-calculator.js
+        creates date inputs
+
+    char-counter.js
+        creates textarea
+
+    image-resizer.js
+        creates upload interface
+
+-->
+
+
+<div id="tool-app">
+
+
+</div>
+
+
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- =========================
+     ABOUT TOOL
+========================= -->
+
+
+<section class="section">
+
+
+<div class="container">
+
+
+<div class="section-title">
+
+
+<h2>
+About Attendance Calculator
+</h2>
+
+
+</div>
+
+
+
+
+<article class="tool-info-card">
+
+<p>
+Toolzary's Attendance Calculator helps students calculate their attendance percentage instantly. Enter your total classes and attended classes to check your current attendance status.
+</p>
+
+
+<p>
+The calculator also shows how many additional classes you need to attend to reach your target percentage and how many classes you can still miss while maintaining your goal.
+</p>
+
+
+<p>
+Whether you are a school student, college student, or teacher, this tool provides fast and accurate attendance calculations directly in your browser without storing your data.
+</p>
+
+</article>
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- =========================
+     HOW TO USE
+========================= -->
+
+<section class="section">
+
+    <div class="container features">
+
+        <div class="section-title">
+
+            <h2>
+                How To Use
+            </h2>
+
+        </div>
+
+        <div class="feature-grid">
+
+            <article class="feature-card">
+
+                <div class="feature-icon">
+
+                    <svg width="40" height="40" viewBox="0 0 48 48" fill="none">
+
+                        <circle cx="24" cy="24" r="20" fill="#4f46e5"/>
+
+                        <text x="24" y="30"
+                              text-anchor="middle"
+                              font-size="18"
+                              font-weight="700"
+                              fill="#fff"
+                              font-family="Arial, sans-serif">
+                            1
+                        </text>
+
+                    </svg>
+
+                </div>
+
+                <h3>
+                    Enter Class Details
+                </h3>
+
+                <p>
+                    Enter the total number of classes held and the number of classes you have attended.
+                </p>
+
+            </article>
+
+            <article class="feature-card">
+
+                <div class="feature-icon">
+
+                    <svg width="40" height="40" viewBox="0 0 48 48" fill="none">
+
+                        <circle cx="24" cy="24" r="20" fill="#4f46e5"/>
+
+                        <text x="24" y="30"
+                              text-anchor="middle"
+                              font-size="18"
+                              font-weight="700"
+                              fill="#fff"
+                              font-family="Arial, sans-serif">
+                            2
+                        </text>
+
+                    </svg>
+
+                </div>
+
+                <h3>
+                    Set Target Percentage
+                </h3>
+
+                <p>
+                    Choose your required attendance percentage. The default target is 75%.
+                </p>
+
+            </article>
+
+            <article class="feature-card">
+
+                <div class="feature-icon">
+
+                    <svg width="40" height="40" viewBox="0 0 48 48" fill="none">
+
+                        <circle cx="24" cy="24" r="20" fill="#4f46e5"/>
+
+                        <text x="24" y="30"
+                              text-anchor="middle"
+                              font-size="18"
+                              font-weight="700"
+                              fill="#fff"
+                              font-family="Arial, sans-serif">
+                            3
+                        </text>
+
+                    </svg>
+
+                </div>
+
+                <h3>
+                    Get Attendance Report
+                </h3>
+
+                <p>
+                    Calculate your attendance percentage instantly using your class records.
+                </p>
+
+            </article>
+            
+        </div>
+
+    </div>
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- =========================
+     FEATURES
+========================= -->
+
+<section class="section features">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <h2>
+                Features
+            </h2>
+
+        </div>
+
+        <div class="feature-grid">
+
+
+            <article class="feature-card">
+
+                <div class="feature-icon">
+
+                    <img
+                    height="40"
+                    width="40"
+                    loading="lazy"
+                    src="/assets/icons/others/zap.svg"
+                    alt="Instant calculation">
+
+                </div>
+
+                <h3>
+                    Target Percentage Support
+                </h3>
+
+                <p>
+                    Set your required attendance percentage and check your progress toward your goal.
+                </p>
+
+            </article>
+
+
+
+            <article class="feature-card">
+
+                <div class="feature-icon">
+
+                    <img 
+                    height="40px"
+                    width="40px"
+                    loading="lazy"
+                    alt=""
+                    src="/assets/icons/others/book-open-check.svg">
+                </div>
+
+                <h3>
+                    Classes Required
+                </h3>
+
+                <p>
+                    Find how many more classes you need to attend to reach your target percentage.
+                </p>
+
+            </article>
+
+
+
+            <article class="feature-card">
+
+                <div class="feature-icon">
+
+                    <img
+                    height="40px"
+                    width="40px"
+                    loading="lazy"
+                    alt=""
+                    src="/assets/icons/others/calendar-x.svg">
+
+                </div>
+
+                <h3>
+                    Absence Tracking
+                </h3>
+
+                <p>
+                    See how many more classes you can miss while maintaining your required attendance.
+                </p>
+
+            </article>
+
+
+
+            <article class="feature-card">
+
+                <div class="feature-icon">
+
+                    <img 
+                    height="40px"
+                    width="40px"
+                    loading="lazy"
+                    alt=""
+                    src="/assets/icons/others/shield-check.svg">
+
+                </div>
+
+                <h3>
+                    Privacy Friendly
+                </h3>
+
+                <p>
+                    All calculations happen in your browser without uploading attendance data.
+                </p>
+
+            </article>
+
+
+
+            <article class="feature-card">
+
+                <div class="feature-icon">
+
+                    <img
+                    height="40px"
+                    width="40px"
+                    loading="lazy"
+                    alt=""
+                    src="/assets/icons/others/graduation-cap.svg">
+
+                </div>
+
+                <h3>
+                    Student Friendly
+                </h3>
+
+                <p>
+                    Designed for school, college, and university students to monitor attendance easily.
+                </p>
+
+            </article>
+
+
+
+            <article class="feature-card">
+
+                <div class="feature-icon">
+
+                   <img
+                   height="40px"
+                   width="40px"
+                   loading="lazy"
+                   alt=""
+                   src="/assets/icons/others/circle-check-big.svg">
+
+                </div>
+
+                <h3>
+                    Accurate Results
+                </h3>
+
+                <p>
+                    Get reliable attendance calculations based on your class attendance records for precise results.
+                </p>
+
+            </article>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- =========================
+     FAQ
+========================= -->
+
+<section class="section">
+
+<div class="container">
+
+
+<div class="section-title">
+
+<h2>
+Frequently Asked Questions
+</h2>
+
+</div>
+
+
+
+<div class="faq-list">
+
+
+
+<!-- FAQ 1 -->
+
+<div class="faq-item">
+
+<button class="faq-question">
+
+<span>
+How is attendance percentage calculated?
+</span>
+
+<img
+class="faq-icon"
+src="/assets/icons/others/chevron-down.svg"
+alt=""
+width="20"
+height="20"
+>
+
+</button>
+
+
+<div class="faq-answer">
+
+<p>
+Attendance percentage is calculated using the formula: (Classes Attended &divide; Total Classes) &times; 100.
+</p>
+
+</div>
+
+</div>
+
+
+
+
+<!-- FAQ 2 -->
+
+<div class="faq-item">
+
+<button class="faq-question">
+
+<span>
+What attendance percentage is usually required?
+</span>
+
+<img
+class="faq-icon"
+src="/assets/icons/others/chevron-down.svg"
+alt=""
+width="20"
+height="20"
+>
+
+</button>
+
+
+<div class="faq-answer">
+
+<p>
+Many schools and colleges require 75% attendance, but requirements may vary. You can set your own target percentage.
+</p>
+
+</div>
+
+</div>
+
+
+
+
+<!-- FAQ 3 -->
+
+<div class="faq-item">
+
+<button class="faq-question">
+
+<span>
+What does Classes Needed mean?
+</span>
+
+<img
+class="faq-icon"
+src="/assets/icons/others/chevron-down.svg"
+alt=""
+width="20"
+height="20"
+>
+
+</button>
+
+
+<div class="faq-answer">
+
+<p>
+It shows how many consecutive classes you need to attend to reach your selected target percentage.
+</p>
+
+</div>
+
+</div>
+
+
+
+
+<!-- FAQ 4 -->
+
+<div class="faq-item">
+
+<button class="faq-question">
+
+<span>
+What does Max Absences Allowed mean?
+</span>
+
+<img
+class="faq-icon"
+src="/assets/icons/others/chevron-down.svg"
+alt=""
+width="20"
+height="20"
+>
+
+</button>
+
+
+<div class="faq-answer">
+
+<p>
+It shows how many more classes you can miss while still maintaining your target attendance percentage.
+</p>
+
+</div>
+
+</div>
+
+
+
+
+<!-- FAQ 5 -->
+
+<div class="faq-item">
+
+<button class="faq-question">
+
+<span>
+Can I use this for college attendance?
+</span>
+
+<img
+class="faq-icon"
+src="/assets/icons/others/chevron-down.svg"
+alt=""
+width="20"
+height="20"
+>
+
+</button>
+
+
+<div class="faq-answer">
+
+<p>
+Yes. The calculator works for school, college, university, and other attendance systems.
+</p>
+
+</div>
+
+</div>
+
+
+
+
+<!-- FAQ 6 -->
+
+<div class="faq-item">
+
+<button class="faq-question">
+
+<span>
+Is my attendance data stored?
+</span>
+
+<img
+class="faq-icon"
+src="/assets/icons/others/chevron-down.svg"
+alt=""
+width="20"
+height="20"
+>
+
+</button>
+
+
+<div class="faq-answer">
+
+<p>
+No. All calculations are performed locally in your browser and your data is not saved.
+</p>
+
+</div>
+
+</div>
+
+
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+<!-- =========================
+     RELATED TOOLS
+========================= -->
+
+
+<section class="section">
+
+
+<div class="container">
+
+
+<div class="section-title">
+
+
+<h2>
+Related Tools
+</h2>
+
+
+<a href="/tools">
+View All
+</a>
+
+
+</div>
+
+
+
+
+
+<div class="tools-grid relatedTools">
+
+
+<!-- existing .tool-card generated here -->
+
+
+</div>
+
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+</main>
+<!-- @include: footers/tools.html -->
+</body>
+</html>

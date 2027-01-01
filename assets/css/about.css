@@ -1,0 +1,1058 @@
+/* =========================================================
+   ABOUT PAGE
+   Page Specific Styling Only
+========================================================= */
+
+.about-hero-actions,
+.about-cta-actions {
+
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    margin-top: 35px;
+    flex-wrap: wrap;
+
+}
+
+
+
+
+
+
+.about-trust span {
+
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+    padding: 8px 18px;
+    border-radius: 999px;
+    font-size: .9rem;
+
+}
+
+
+
+
+
+
+
+/* ================= STATS ================= */
+
+
+
+.about-stats {
+
+    max-width: 1100px;
+    margin: 40px auto 100px;
+    padding: 0 20px;
+
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 22px;
+
+}
+
+
+
+.about-stat-card {
+
+    background: var(--card-bg);
+
+    border: 1px solid var(--border-color);
+
+    border-radius: 22px;
+
+    padding: 35px 20px;
+
+    text-align: center;
+
+    transition:
+        transform .35s ease,
+        box-shadow .35s ease,
+        border-color .35s ease;
+
+}
+
+
+
+.about-stat-card:hover {
+
+    transform: translateY(-8px);
+
+    box-shadow: 0 20px 45px rgba(79,70,229,.15);
+
+    border-color: #4f46e5;
+
+}
+
+
+
+.about-stat-card strong {
+
+    display:block;
+
+    font-size:2.4rem;
+
+    color:#4f46e5;
+
+    margin-bottom:10px;
+
+}
+
+
+
+.about-stat-card span {
+
+    color:var(--text-muted);
+
+}
+
+
+
+
+
+
+
+
+/* ================= INTRO ================= */
+
+
+
+.about-introduction {
+
+
+    max-width:1100px;
+
+    margin:0 auto 120px;
+
+    padding:0 20px;
+
+
+    display:grid;
+
+    grid-template-columns:1.1fr .9fr;
+
+    gap:50px;
+
+    align-items:center;
+
+
+}
+
+
+
+.about-intro-text h2 {
+
+    font-size:2.4rem;
+
+    margin-bottom:25px;
+
+}
+
+
+
+.about-intro-text p {
+
+    line-height:1.9;
+
+    margin-bottom:18px;
+
+    color:var(--text-muted);
+
+}
+
+
+
+
+
+.about-visual-card {
+
+
+    background:
+    linear-gradient(
+        145deg,
+        rgba(79,70,229,.15),
+        transparent
+    ),
+    var(--card-bg);
+
+
+    border:1px solid var(--border-color);
+
+    border-radius:30px;
+
+    min-height:350px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+
+    transition:.35s ease;
+
+
+}
+
+
+
+.about-visual-card:hover {
+
+    transform:translateY(-10px);
+
+}
+
+
+
+.about-visual-icon {
+
+
+    width:120px;
+
+    height:120px;
+
+    border-radius:30px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+
+    background:rgba(79,70,229,.12);
+
+    color:#4f46e5;
+
+
+    margin-bottom:25px;
+
+
+    transition:.4s ease;
+
+
+}
+
+
+
+.about-visual-card:hover .about-visual-icon {
+
+    transform:rotate(8deg) scale(1.08);
+
+}
+
+
+
+
+
+
+
+/* ================= SECTION HEADING ================= */
+
+
+
+.about-section-heading {
+
+
+    text-align:center;
+
+    max-width:700px;
+
+    margin:0 auto 50px;
+
+}
+
+
+
+.about-section-heading h2 {
+
+    font-size:2.5rem;
+
+    margin-bottom:15px;
+
+}
+
+
+
+.about-section-heading p {
+
+    color:var(--text-muted);
+
+}
+
+
+
+
+
+
+
+/* ================= AUDIENCE ================= */
+
+
+
+.about-audience,
+.about-features,
+.about-process,
+.about-categories {
+
+    max-width:1200px;
+
+    margin:0 auto 120px;
+
+    padding:0 20px;
+
+}
+
+
+
+
+
+.about-audience-grid {
+
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:25px;
+
+
+}
+
+
+
+
+.about-audience-card {
+
+
+    background:var(--card-bg);
+
+    border:1px solid var(--border-color);
+
+    border-radius:24px;
+
+    padding:35px 25px;
+
+    text-align:center;
+
+
+    transition:.35s ease;
+
+
+}
+
+
+
+
+.about-audience-card:hover {
+
+
+    transform:translateY(-10px);
+
+    box-shadow:0 20px 40px rgba(0,0,0,.08);
+
+
+}
+
+
+.about-audience-card:hover .about-card-icon {
+
+    transform:translateY(-6px) rotate(6deg);
+
+    background:#4f46e5;
+
+    color:white;
+
+}
+
+
+.about-card-icon {
+
+
+     width:75px;
+    height:75px;
+
+    border-radius:22px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    margin:0 auto 22px;
+
+    color:#4f46e5;
+
+    background:rgba(79,70,229,.12);
+
+    transition:.35s ease;
+
+}
+
+
+
+
+
+
+
+
+
+/* ================= FEATURE CARDS ================= */
+
+
+
+.about-feature-grid {
+
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:25px;
+
+
+}
+
+
+
+.about-feature-card {
+
+
+    background:var(--card-bg);
+
+    border:1px solid var(--border-color);
+
+    border-radius:26px;
+
+    padding:35px;
+
+
+    transition:
+    transform .35s ease,
+    box-shadow .35s ease,
+    border-color .35s ease;
+
+
+}
+
+
+
+
+
+.about-feature-card:hover {
+
+
+    transform:translateY(-10px);
+
+    border-color:#4f46e5;
+
+    box-shadow:
+    0 25px 50px rgba(79,70,229,.14);
+
+
+}
+
+
+
+.about-feature-icon {
+
+
+    width:75px;
+
+    height:75px;
+
+    border-radius:22px;
+
+
+    background:rgba(79,70,229,.12);
+
+    color:#4f46e5;
+
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+
+    margin-bottom:25px;
+
+
+    transition:.4s ease;
+
+
+}
+
+
+
+
+.about-feature-card:hover .about-feature-icon {
+
+
+    transform:
+    translateY(-5px)
+    rotate(8deg);
+
+
+    background:#4f46e5;
+
+    color:white;
+
+
+}
+
+
+
+.about-feature-card h3 {
+
+
+    margin-bottom:12px;
+
+    font-size:1.35rem;
+
+
+}
+
+
+
+.about-feature-card p {
+
+
+    color:var(--text-muted);
+
+    line-height:1.7;
+
+
+}
+
+
+
+
+
+
+
+
+/* ================= PROCESS ================= */
+
+
+
+.about-process-grid {
+
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:25px;
+
+
+}
+
+
+
+.about-process-card {
+
+
+    padding:35px;
+
+    border-radius:25px;
+
+    background:var(--card-bg);
+
+    border:1px solid var(--border-color);
+
+
+    transition:.35s ease;
+
+
+}
+
+
+
+.about-process-card:hover {
+
+
+    transform:translateY(-8px);
+
+
+}
+
+
+
+
+.about-process-card span {
+
+
+    font-size:2rem;
+
+    font-weight:700;
+
+    color:#4f46e5;
+
+
+}
+
+
+
+
+
+
+
+/* ================= CATEGORY ================= */
+
+
+
+.about-category-grid {
+
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:25px;
+
+
+}
+
+
+
+
+
+
+
+
+/* ================= FINAL CTA ================= */
+
+
+
+.about-final-cta {
+
+
+    max-width:1000px;
+
+    margin:0 auto 100px;
+
+    padding:70px 30px;
+
+    text-align:center;
+
+
+    border-radius:35px;
+
+
+    background:
+    linear-gradient(
+    135deg,
+    rgba(79,70,229,.15),
+    transparent
+    );
+
+
+    border:1px solid var(--border-color);
+
+
+}
+
+
+
+.about-final-cta h2 {
+
+
+    font-size:2.5rem;
+
+    margin-bottom:20px;
+
+
+}
+
+
+
+.about-final-cta p {
+
+
+    color:var(--text-muted);
+
+    margin-bottom:30px;
+
+
+}
+
+
+
+
+
+
+
+/* ================= RESPONSIVE ================= */
+
+
+
+@media(max-width:900px){
+
+
+.about-stats,
+.about-audience-grid,
+.about-feature-grid,
+.about-process-grid,
+.about-category-grid {
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+
+
+.about-introduction {
+
+    grid-template-columns:1fr;
+
+}
+
+
+}
+
+
+
+
+@media(max-width:600px){
+
+
+.about-stats,
+.about-audience-grid,
+.about-feature-grid,
+.about-process-grid,
+.about-category-grid {
+
+    grid-template-columns:1fr;
+
+}
+
+
+
+
+
+
+
+.about-feature-card,
+.about-audience-card,
+.about-process-card {
+
+    padding:25px;
+
+}
+
+
+}
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+/* ---------- TABLET ---------- */
+
+@media (max-width: 900px) {
+
+    .about-stats,
+    .about-audience-grid,
+    .about-feature-grid,
+    .about-process-grid,
+    .about-category-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    .about-introduction {
+        grid-template-columns: 1fr;
+        gap: 35px;
+        margin-bottom: 90px;
+    }
+
+    .about-visual-card {
+        min-height: 300px;
+    }
+
+    .about-section-heading {
+        margin-bottom: 40px;
+    }
+
+    .about-section-heading h2 {
+        font-size: 2.1rem;
+    }
+
+    .about-intro-text h2 {
+        font-size: 2.1rem;
+    }
+
+    .about-audience,
+    .about-features,
+    .about-process,
+    .about-categories {
+        margin-bottom: 90px;
+    }
+
+    .about-final-cta {
+        margin-left: 20px;
+        margin-right: 20px;
+        margin-bottom: 80px;
+        padding: 55px 25px;
+    }
+
+    .about-final-cta h2 {
+        font-size: 2.1rem;
+    }
+}
+
+
+/* ---------- MOBILE ---------- */
+
+@media (max-width: 600px) {
+
+    /* General sections */
+
+    .about-audience,
+    .about-features,
+    .about-process,
+    .about-categories {
+        width: 100%;
+        padding: 0 16px;
+        margin-bottom: 70px;
+    }
+
+
+    /* Hero buttons */
+
+    .about-hero-actions,
+    .about-cta-actions {
+        gap: 12px;
+        margin-top: 25px;
+    }
+
+    .about-hero-actions > *,
+    .about-cta-actions > * {
+        width: 100%;
+        max-width: 320px;
+    }
+
+
+    /* Trust badges */
+
+    .about-trust {
+        gap: 8px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .about-trust span {
+        padding: 7px 13px;
+        font-size: .82rem;
+    }
+
+
+    /* Stats */
+
+    .about-stats {
+        width: 100%;
+        padding: 0 16px;
+        margin: 30px auto 70px;
+
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .about-stat-card {
+        padding: 24px 12px;
+        border-radius: 18px;
+    }
+
+    .about-stat-card strong {
+        font-size: 1.8rem;
+        margin-bottom: 6px;
+    }
+
+    .about-stat-card span {
+        font-size: .85rem;
+    }
+
+
+    /* Introduction */
+
+    .about-introduction {
+        width: 100%;
+        padding: 0 16px;
+        margin-bottom: 70px;
+        gap: 30px;
+    }
+
+    .about-intro-text h2 {
+        font-size: 1.8rem;
+        line-height: 1.25;
+        margin-bottom: 18px;
+    }
+
+    .about-intro-text p {
+        font-size: .95rem;
+        line-height: 1.75;
+        margin-bottom: 14px;
+    }
+
+
+    /* Visual card */
+
+    .about-visual-card {
+        min-height: 260px;
+        padding: 30px 20px;
+        border-radius: 24px;
+    }
+
+    .about-visual-icon {
+        width: 90px;
+        height: 90px;
+        border-radius: 24px;
+        margin-bottom: 18px;
+    }
+
+
+    /* Section headings */
+
+    .about-section-heading {
+        padding: 0 5px;
+        margin-bottom: 30px;
+    }
+
+    .about-section-heading h2 {
+        font-size: 1.8rem;
+        line-height: 1.25;
+        margin-bottom: 10px;
+    }
+
+    .about-section-heading p {
+        font-size: .92rem;
+        line-height: 1.65;
+    }
+
+
+    /* Audience */
+
+    .about-audience-grid {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    .about-audience-card {
+        padding: 28px 20px;
+        border-radius: 20px;
+    }
+
+    .about-card-icon {
+        width: 65px;
+        height: 65px;
+        border-radius: 19px;
+        margin-bottom: 17px;
+    }
+
+
+    /* Feature cards */
+
+    .about-feature-grid {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    .about-feature-card {
+        padding: 25px 20px;
+        border-radius: 21px;
+    }
+
+    .about-feature-icon {
+        width: 65px;
+        height: 65px;
+        border-radius: 19px;
+        margin-bottom: 18px;
+    }
+
+    .about-feature-card h3 {
+        font-size: 1.2rem;
+        margin-bottom: 9px;
+    }
+
+    .about-feature-card p {
+        font-size: .92rem;
+        line-height: 1.65;
+    }
+
+
+    /* Process */
+
+    .about-process-grid {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    .about-process-card {
+        padding: 25px 20px;
+        border-radius: 21px;
+    }
+
+    .about-process-card span {
+        font-size: 1.7rem;
+    }
+
+
+    /* Categories */
+
+    .about-category-grid {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+
+    /* Final CTA */
+
+    .about-final-cta {
+        width: calc(100% - 32px);
+        margin: 0 auto 60px;
+        padding: 45px 20px;
+        border-radius: 25px;
+    }
+
+    .about-final-cta h2 {
+        font-size: 1.8rem;
+        line-height: 1.25;
+        margin-bottom: 14px;
+    }
+
+    .about-final-cta p {
+        font-size: .92rem;
+        line-height: 1.65;
+        margin-bottom: 22px;
+    }
+}
+
+
+/* ---------- SMALL PHONES ---------- */
+
+@media (max-width: 380px) {
+
+    .about-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .about-stat-card {
+        padding: 22px 15px;
+    }
+
+    .about-section-heading h2,
+    .about-intro-text h2,
+    .about-final-cta h2 {
+        font-size: 1.6rem;
+    }
+
+    .about-feature-card,
+    .about-audience-card,
+    .about-process-card {
+        padding: 22px 17px;
+    }
+}

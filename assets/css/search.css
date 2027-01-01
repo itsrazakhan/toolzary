@@ -1,0 +1,235 @@
+/* =====================================
+   SEARCH RESULTS
+===================================== */
+
+.search-results{
+
+    width: min(1200px,92%);
+    margin:80px auto;
+    scroll-margin-top:120px;
+
+}
+
+
+
+.section-heading{
+
+    text-align:center;
+    margin-bottom:40px;
+
+}
+
+
+
+.section-heading h2{
+
+    font-size:clamp(2rem,4vw,2.8rem);
+    margin-bottom:10px;
+
+}
+
+
+
+.section-heading p{
+
+    color:var(--text-light);
+    font-size:1rem;
+
+}
+
+
+
+
+
+/* =====================================
+   NO RESULTS
+===================================== */
+
+.no-results{
+
+    grid-column:1/-1;
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+
+    text-align:center;
+
+    padding:80px 20px;
+
+    border:1px solid var(--border-color);
+    border-radius:24px;
+
+    background:var(--card-bg);
+
+}
+
+
+
+.no-results-icon{
+
+    width:100px;
+    height:100px;
+
+    color:var(--primary);
+
+    opacity:.8;
+
+    margin-bottom:24px;
+
+}
+
+.query {
+    color: var(--primary);
+}
+
+
+.no-results h2{
+
+    font-size:2rem;
+    margin-bottom:12px;
+
+}
+
+
+
+.no-results p{
+
+    max-width:550px;
+
+    color:var(--text-light);
+
+    line-height:1.7;
+
+    margin-bottom:30px;
+
+}
+
+
+
+/* =====================================
+   SUGGESTED LINKS
+===================================== */
+
+.suggest-links{
+
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:12px;
+
+}
+
+
+
+
+/* =====================================
+   SEARCH RESULTS — RESPONSIVE
+===================================== */
+
+@media (max-width: 768px) {
+
+    .search-results {
+        width: min(1200px, 94%);
+        margin: 60px auto;
+        scroll-margin-top: 100px;
+    }
+
+    .section-heading {
+        margin-bottom: 30px;
+        padding: 0 8px;
+    }
+
+    .section-heading h2 {
+        font-size: clamp(1.8rem, 7vw, 2.3rem);
+        line-height: 1.2;
+    }
+
+    .section-heading p {
+        font-size: .95rem;
+        line-height: 1.6;
+    }
+
+    #searchGrid {
+        grid-template-columns: 1fr;
+    }
+
+    .no-results {
+        padding: 55px 18px;
+        border-radius: 20px;
+    }
+
+    .no-results-icon {
+        width: 80px;
+        height: 80px;
+        margin-bottom: 20px;
+    }
+
+    .no-results h2 {
+        font-size: 1.5rem;
+        line-height: 1.35;
+        margin-bottom: 12px;
+    }
+
+    .no-results p {
+        font-size: .95rem;
+        line-height: 1.65;
+        margin-bottom: 25px;
+    }
+
+    .suggest-links {
+        width: 100%;
+        gap: 10px;
+    }
+
+    .suggest-links a {
+        width: 100%;
+        text-align: center;
+    }
+
+}
+
+
+/* =====================================
+   SMALL PHONES
+===================================== */
+
+@media (max-width: 480px) {
+
+    .search-results {
+        width: 92%;
+        margin: 45px auto;
+    }
+
+    .section-heading {
+        margin-bottom: 25px;
+    }
+
+    .section-heading h2 {
+        font-size: 1.7rem;
+    }
+
+    .section-heading p {
+        font-size: .9rem;
+    }
+
+    .no-results {
+        padding: 45px 15px;
+        border-radius: 18px;
+    }
+
+    .no-results-icon {
+        width: 70px;
+        height: 70px;
+    }
+
+    .no-results h2 {
+        font-size: 1.35rem;
+    }
+
+    .no-results p {
+        font-size: .9rem;
+    }
+
+}
