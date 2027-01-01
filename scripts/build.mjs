@@ -93,22 +93,22 @@ function footerHtml() {
 }
 
 function normalizeHeadAssets(html) {
-  const sharedAssets = `    <!-- Shared Toolzary favicon and app icon configuration -->
+  const sharedAssets = \`    <!-- Shared Toolzary favicon and app icon configuration -->
     <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicons/favicon-16x16.png">
     <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicons/favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="48x48" href="/assets/favicons/favicon-48x48.png">
     <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicons/favicon-192x192.png">
     <link rel="icon" type="image/png" sizes="512x512" href="/assets/favicons/favicon-512x512.png">
     <link rel="icon" type="image/svg+xml" href="/assets/favicons/favicon-512x512.svg" sizes="any">
-    <link rel="manifest" href="/manifest.json">`;
+    <link rel="manifest" href="/manifest.json">\`;
   const withoutOldAssets = html.replace(
-    /<link\\b(?=[^>]*\\brel\\s*=\\s*["'](?:icon|shortcut icon|apple-touch-icon|manifest)["'])[^>]*>\\s*/gi,
+    /<link\b(?=[^>]*\brel\s*=\s*["'](?:icon|shortcut icon|apple-touch-icon|manifest)["'])[^>]*>\s*/gi,
     ''
   );
-  if (!/<head\\b[^>]*>/i.test(withoutOldAssets)) {
+  if (!/<head\b[^>]*>/i.test(withoutOldAssets)) {
     throw new Error('Cannot add favicon links: HTML document has no head element.');
   }
-  return withoutOldAssets.replace(/<\\/head>/i, `\\n${sharedAssets}\\n</head>`);
+  return withoutOldAssets.replace(/<\/head>/i, \`\n\${sharedAssets}\n</head>\`);
 }
 
 async function build() {
