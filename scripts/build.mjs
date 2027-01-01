@@ -92,6 +92,27 @@ function footerHtml() {
     .replace('{{version}}', escapeHtml(version)));
 }
 
+function normalizeHeadAssets(html) {
+  const sharedAssets = [
+    '    <!-- Shared Toolzary favicon and app icon configuration -->',
+    '    <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicons/favicon-16x16.png">',
+    '    <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicons/favicon-32x32.png">',
+    '    <link rel="icon" type="image/png" sizes="48x48" href="/assets/favicons/favicon-48x48.png">',
+    '    <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicons/favicon-192x192.png">',
+    '    <link rel="icon" type="image/png" sizes="512x512" href="/assets/favicons/favicon-512x512.png">',
+    '    <link rel="icon" type="image/svg+xml" href="/assets/favicons/favicon-512x512.svg" sizes="any">',
+    '    <link rel="manifest" href="/manifest.json">'
+  ].join('\n');
+  const withoutOldAssets = html.replace(
+    /<link\b(?=[^>]*\brel\s*=\s*["'](?:icon|shortcut icon|apple-touch-icon|manifest)["'])[^>]*>\s*/gi,
+    ''
+  );
+  if (!/<head\b[^>]*>/i.test(withoutOldAssets)) {
+    throw new Error('Cannot add favicon links: HTML document has no head element.');
+  }
+  return withoutOldAssets.replace(/<\/head>/i, '\n' + sharedAssets + '\n</head>');
+}
+
 async function build() {
   const pageFiles = await listHtmlFiles(sourceRoot);
   if (!pageFiles.length) throw new Error('No HTML source pages found in src/pages.');
@@ -110,6 +131,7 @@ async function build() {
     if (!html.match(oldHeaderPattern)) throw new Error(`Missing header include in ${relativePath}`);
     if (!html.match(oldFooterPattern)) throw new Error(`Missing footer include in ${relativePath}`);
     html = html.replace(oldHeaderPattern, header).replace(oldFooterPattern, footer);
+    html = normalizeHeadAssets(html);
     html = html.replace(/\s*<script\b[^>]*src=["']\/assets\/js\/footer\.js["'][^>]*><\/script>/gi, '');
     if (!html.includes('/assets/css/components.css')) {
       const stylesheetLinks = [...html.matchAll(/<link\b[^>]*rel=["']stylesheet["'][^>]*>/gi)];
