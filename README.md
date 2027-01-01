@@ -2,7 +2,7 @@
 
 > Free, simple browser-based tools.
 
-**Current version: `0.2.0`**  
+**Current version: `0.2.1`**  
 Toolzary is a static website containing small online tools. Pages are authored as HTML source templates, shared site chrome is generated from JSON data, and the build writes deployable HTML files into the project root.
 
 ## Contents
