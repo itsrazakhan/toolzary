@@ -3,19 +3,19 @@
 
 <head>
     <!-- Favicons -->
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicons/favicon-16x16.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="48x48" href="/assets/favicons/favicon-48x48.png">
 
     <!-- Apple Touch Icon -->
-    <link rel="apple-touch-icon" sizes="180x180" href="/favicon-180x180.png">
+    <link rel="apple-touch-icon" sizes="192x192" href="/assets/favicons/favicon-192x192.png">
 
     <!-- PWA / Android -->
-    <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png">
-    <link rel="icon" type="image/png" sizes="512x512" href="/favicon-512x512.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicons/favicon-192x192.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="/assets/favicons/favicon-512x512.png">
 
     <!-- SVG favicon -->
-    <link rel="icon" type="image/svg+xml" href="/favicon-512x512.svg">
+    <link rel="icon" type="image/svg+xml" href="/assets/favicons/favicon-512x512.svg">
 
 
     <meta charset="UTF-8">
@@ -119,6 +119,7 @@
         rel="stylesheet"
         href="/assets/css/contact.css"
     >
+    <link rel="stylesheet" href="/assets/css/components.css">
 
     <!-- Organization Schema -->
     <script type="application/ld+json">
@@ -164,11 +165,6 @@
         src="/assets/js/script.js"
     ></script>
 
-    <script
-        defer
-        src="/assets/js/footer.js"
-    ></script>
-
 </head>
 
 
@@ -179,175 +175,47 @@
 <!-- ================= HEADER ================= -->
 <!-- ================= HEADER ================= -->
 <header class="site-header" id="siteHeader">
-
-    <a href="/" class="logo" aria-label="Toolzary Home">
-
-        <img
-            src="/assets/logos/logo.svg"
-            alt="Toolzary"
-            width="36"
-            height="36"
-        >
-
-        <span>Toolzary</span>
-
-    </a>
-
-
-    <!-- Mobile menu button -->
-    <button
-        class="mobile-menu-toggle"
-        id="mobileMenuToggle"
-        type="button"
-        aria-label="Open menu"
-        aria-expanded="false"
-        aria-controls="mobileMenu"
-    >
-
-        <img
-            src="/assets/icons/others/menu.svg"
-            alt=""
-            width="26"
-            height="26"
-            class="menu-open-icon"
-        >
-
-        <img
-            src="/assets/icons/others/plus.svg"
-            alt=""
-            width="26"
-            height="26"
-            class="menu-close-icon"
-        >
-
+  <a href="/" class="logo" aria-label="Toolzary Home">
+    <img src="/assets/logos/logo.svg" alt="Toolzary" width="36" height="36">
+    <span>Toolzary</span>
+  </a>
+  
+  <button class="mobile-menu-toggle" id="mobileMenuToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+    <img src="/assets/icons/others/menu.svg" alt="" width="26" height="26" class="menu-open-icon">
+    <img src="/assets/icons/others/plus.svg" alt="" width="26" height="26" class="menu-close-icon">
+  </button>
+  <nav class="desktop-nav" aria-label="Main navigation">
+    <a href="/tools/">Tools</a>
+    <a href="/tools/categories/">Tool Categories</a>
+    <a href="/about/">About</a>
+    <a href="/contact/">Contact</a>
+    <button id="darkToggle" class="theme-toggle" type="button" aria-label="Toggle dark mode">
+      <img src="/assets/icons/others/moon.svg" alt="" width="24" height="24" class="themeIcon">
     </button>
-
-
-    <!-- Desktop navigation -->
-    <nav class="desktop-nav" aria-label="Main navigation">
-
-        <a href="/tools">
-            Tools
-        </a>
-
-        <a href="/tools/categories">
-            Tool Categories
-        </a>
-
-        <a href="/about">
-            About
-        </a>
-
-        <a href="/contact">
-            Contact
-        </a>
-
-        <button
-            id="darkToggle"
-            class="theme-toggle"
-            type="button"
-            aria-label="Toggle dark mode"
-        >
-
-            <img
-                src="/assets/icons/others/moon.svg"
-                alt=""
-                width="24"
-                height="24"
-                class="themeIcon"
-            >
-
-        </button>
-
-    </nav>
-
-
-    <!-- =================================================
-         FULL SCREEN MOBILE MENU
-    ================================================== -->
-
-    <div
-        class="mobile-menu"
-        id="mobileMenu"
-        aria-hidden="true"
-    >
-
-        <div class="mobile-menu-inner">
-
-            <nav class="mobile-nav" aria-label="Mobile navigation">
-
-                <a href="/tools">
-                    <span>Tools</span>
-                    <img
-                        src="/assets/icons/others/chevron-down.svg"
-                        alt=""
-                    >
-                </a>
-
-                <a href="/tools/categories">
-                    <span>Tool Categories</span>
-                    <img
-                        src="/assets/icons/others/chevron-down.svg"
-                        alt=""
-                    >
-                </a>
-
-                <a href="/about">
-                    <span>About</span>
-                    <img
-                        src="/assets/icons/others/chevron-down.svg"
-                        alt=""
-                    >
-                </a>
-
-                <a href="/contact">
-                    <span>Contact</span>
-                    <img
-                        src="/assets/icons/others/chevron-down.svg"
-                        alt=""
-                    >
-                </a>
-
-            </nav>
-
-
-            <div class="mobile-menu-bottom">
-
-                <div class="mobile-menu-tagline">
-                    <strong>Toolzary</strong>
-
-                    <span>
-                        Free tools. Simple. Fast.
-                    </span>
-                </div>
-
-
-                <button
-                    class="mobile-theme-toggle darkToggle"
-                    type="button"
-                >
-
-                    <span class="mobile-theme-label">
-                        Dark Mode
-                    </span>
-
-                    <img
-                        src="/assets/icons/others/moon.svg"
-                        alt=""
-                        width="22"
-                        height="22"
-                        class="mobileThemeIcon"
-                    >
-
-                </button>
-
-            </div>
-
+  </nav>
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <div class="mobile-menu-inner">
+      
+      <nav class="mobile-nav" aria-label="Mobile navigation">
+        <a href="/tools/"><span>Tools</span><img src="/assets/icons/others/chevron-down.svg" alt=""></a>
+        <a href="/tools/categories/"><span>Tool Categories</span><img src="/assets/icons/others/chevron-down.svg" alt=""></a>
+        <a href="/about/"><span>About</span><img src="/assets/icons/others/chevron-down.svg" alt=""></a>
+        <a href="/contact/"><span>Contact</span><img src="/assets/icons/others/chevron-down.svg" alt=""></a>
+      </nav>
+      <div class="mobile-menu-bottom">
+        <div class="mobile-menu-tagline">
+          <strong>Toolzary</strong>
+          <span>Free tools. Simple. Fast.</span>
         </div>
-
+        <button class="mobile-theme-toggle darkToggle" type="button" aria-label="Toggle dark mode">
+          <span class="mobile-theme-label">Dark Mode</span>
+          <img src="/assets/icons/others/moon.svg" alt="" width="22" height="22" class="mobileThemeIcon">
+        </button>
+      </div>
     </div>
-
+  </div>
 </header>
+
 
 
 
@@ -1025,9 +893,37 @@ Back Home
 
 
 
-<footer id="site-footer">
-
+<footer id="site-footer" class="site-footer" data-generated="true">
+  <div class="footer-grid">
+    <section class="footer-section">
+      <h3>Toolzary</h3>
+      <p>Professional online tools for everyone.</p>
+      <div class="footer-social"><a href="https://github.com/itsrazakhan/toolzary" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.15 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.62.24 2.85.12 3.15.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg></a>
+        <a href="https://x.com/toolzary" target="_blank" rel="noopener noreferrer" aria-label="X"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+        <a href="https://youtube.com/@toolzary" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a></div>
+    </section>
+    <section class="footer-section"><h4>Quick Links</h4><a href="/">Home</a>
+      <a href="/about/">About</a>
+      <a href="/contact/">Contact</a></section>
+    <section class="footer-section"><h4>Legal</h4><a href="/privacy/">Privacy Policy</a>
+      <a href="/terms/">Terms &amp; Conditions</a>
+      <a href="/disclaimer/">Disclaimer</a>
+      <a href="/cookies/">Cookie Policy</a></section>
+    <section class="footer-section"><h4>Featured Tools</h4><a href="/tools/age-calculator/">Age Calculator</a>
+      <a href="/tools/attendance-calculator/">Attendance Calculator</a>
+      <a href="/tools/grade-calculator/">Grade Calculator</a>
+      <a href="/tools/exam-countdown/">Exam Countdown</a>
+      <a href="/tools/pdf-merger/">PDF Merger</a></section>
+    <section class="footer-section"><h4>Featured Categories</h4><a href="/tools/categories/calculators/">Calculators</a>
+      <a href="/tools/categories/education-tools/">Study Tools</a>
+      <a href="/tools/categories/pdf-tools/">PDF Tools</a></section>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2027 Toolzary. Built for safety and efficiency. All rights reserved.</span>
+    <span class="site-version" aria-label="Website version">Version 0.2.0</span>
+  </div>
 </footer>
+
 
 
 

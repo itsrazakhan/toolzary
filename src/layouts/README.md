@@ -1,16 +1,18 @@
 # Page composition
 
-Toolzary pages keep their existing page-specific HTML in `src/pages/`.
+Toolzary pages keep their page-specific HTML in `src/pages/`.
 
-Repeated site chrome is stored as exact reusable fragments:
+The shared site chrome is generated from one header template, one footer template, and central JSON settings:
 
-- `src/components/headers/` contains the 11 header variants used by the current pages.
-- `src/components/footers/` contains the 9 footer variants used by the current pages.
+- `src/components/header.html` — shared header markup.
+- `src/components/footer.html` — shared footer markup.
+- `src/data/site.json` — brand settings, navigation, search-enabled pages, social links, and footer sections.
 
-A page template includes a component with a marker such as:
+Every source page contains these markers:
 
 ```html
-<!-- @include: headers/site-default.html -->
+<!-- @header -->
+<!-- @footer -->
 ```
 
-The build script expands these markers into static HTML. It does not inject content in the browser, add a framework, or change the page's CSS/JavaScript behavior. The generated HTML files remain in their original root-level paths so existing root-relative URLs continue to work.
+`scripts/build.mjs` replaces the markers with static HTML. The browser does not need to inject the shared header or footer at runtime. Generated pages are written to their existing root-level routes so root-relative URLs continue to work.

@@ -1,9 +1,11 @@
 {
   "name": "toolzary",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
   "type": "module",
+  "description": "A collection of free, simple browser-based tools.",
   "scripts": {
-    "build": "node scripts/build.mjs"
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/check.mjs"
   }
 }

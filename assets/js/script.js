@@ -90,9 +90,6 @@ function initializeSite() {
     initRevealAnimations();
 
 
-    if (typeof initFooter === "function") {
-        initFooter();
-    }
 
 }
 

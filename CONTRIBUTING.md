@@ -1,48 +1,108 @@
 # Contributing to Toolzary
 
-Thank you for taking the time to improve Toolzary.
+Thank you for considering a contribution. Keep changes focused, preserve the existing design language, and make sure the generated static website works before submitting a pull request.
 
 ## Before you start
 
-- Check existing issues and pull requests so work is not duplicated.
-- For a new feature, open an issue first and describe the user problem it solves.
-- Keep changes focused. Toolzary aims to remain a small collection of useful tools rather than an unrelated bundle of utilities.
+1. Check existing issues and pull requests to avoid duplicate work.
+2. For a substantial change, open an issue first to discuss the scope.
+3. Keep each pull request focused on one feature, fix, or documentation improvement.
+4. Do not commit generated or unrelated changes unless the task specifically requires them.
 
-## Development workflow
+## Project workflow
 
-1. Fork the repository.
-2. Clone your fork.
-3. Create a focused branch, such as `feat/improve-attendance-results` or `fix/pdf-file-validation`.
-4. Make the smallest complete change.
-5. Test the affected pages on desktop and mobile-sized screens.
-6. Open a pull request with a clear summary and testing notes.
+The source of truth is organised as follows:
 
-## Project conventions
+- Page templates: `src/pages/`
+- Shared header/footer templates: `src/components/`
+- Shared site settings: `src/data/site.json`
+- Tool catalogue: `data/tools.json`
+- Category catalogue: `data/categories.json`
+- CSS and JavaScript: `assets/`
+- Build script: `scripts/build.mjs`
 
-- Keep the site static and use HTML, CSS, and vanilla JavaScript.
-- The existing Node.js build script only expands reusable HTML components; it adds no framework or third-party dependency.
-- Edit page templates in `src/pages/`; root-level HTML files are generated output and should not be edited directly.
-- Reuse shared fragments in `src/components/headers/` and `src/components/footers/` instead of duplicating header/footer markup.
-- Run `npm run build` after changing a page template or shared component.
-- Keep tool metadata in `data/tools.json` and category metadata in `data/categories.json`.
-- Reuse existing design language and icons where practical.
-- Give form controls visible labels and make actions keyboard accessible.
-- Validate user input and show clear, helpful error messages.
-- Do not add uploads, analytics, or tracking without documenting the change and updating the privacy pages.
-- Do not overwrite, recompress, or replace brand assets without a specific reason.
+Root-level HTML pages are generated output. Edit the matching source template under `src/pages/` and run the build instead of editing generated HTML directly.
 
-## Adding a tool
+## Development setup
 
-A new tool should include a dedicated page template under `src/pages/tools/<tool-id>/`, any necessary tool-specific CSS and JavaScript under `assets/`, an entry in `data/tools.json`, an appropriate category, and an updated sitemap entry. Add matching visual assets when available. Run `npm run build` to generate its root-level page before testing or committing.
+Requirements: Node.js 18 or newer. No dependency installation is needed for the current build.
+
+```bash
+npm run check
+npm run build
+```
+
+Use a local static server to test the site. Some pages fetch JSON data, so opening them directly with `file://` may not work correctly.
+
+## Coding guidelines
+
+### HTML
+
+- Use semantic elements and accessible labels.
+- Keep one `<!-- @header -->` and one `<!-- @footer -->` placeholder per page.
+- Keep links and paths consistent with the existing root-relative URL convention.
+- Add meaningful page titles, descriptions, and metadata.
+- Set button types explicitly (`button`, `submit`, or `reset`).
+
+### CSS
+
+- Use existing design tokens where practical.
+- Preserve the established indigo/purple visual identity.
+- Prefer reusable classes over broad element selectors.
+- Test light and dark themes.
+- Test responsive layouts at narrow and wide widths.
+- Provide visible keyboard focus states.
+- Respect `prefers-reduced-motion`.
+- Avoid unnecessary animation, large hover movement, and expensive effects.
+
+### JavaScript
+
+- Keep code readable and scoped to the feature.
+- Validate user input and handle error states.
+- Avoid unnecessary dependencies.
+- Avoid `eval` and unsafe HTML insertion of untrusted values.
+- Do not log personal or sensitive user data.
+- Check the browser console during testing.
+
+### Data
+
+- Keep JSON valid; do not add comments or trailing commas.
+- Use unique tool and category IDs.
+- Ensure tool category and related-tool references resolve.
+- Use accurate descriptions and existing asset paths.
+
+## Adding a tool or category
+
+Follow the project guides:
+
+- [How to Add a Tool](HOW_TO_ADD_TOOL.md)
+- [How to Add a Category](HOW_TO_ADD_CATEGORY.md)
 
 ## Pull request checklist
 
-- [ ] The change solves a clearly stated problem.
-- [ ] The affected page loads without console errors.
-- [ ] Inputs, validation, results, reset, and download actions work as applicable.
-- [ ] Keyboard navigation and labels remain usable.
-- [ ] Layout works on mobile and desktop.
-- [ ] Documentation and legal pages are updated when behavior or data handling changes.
-- [ ] No unrelated files or visual assets were changed.
+Before opening a pull request:
 
-Please be respectful, constructive, and specific in issues and reviews.
+- [ ] The change is focused and explained.
+- [ ] Source files are edited in the correct locations.
+- [ ] `npm run check` passes.
+- [ ] `npm run build` passes.
+- [ ] The generated page has been tested locally.
+- [ ] Desktop and mobile layouts have been checked.
+- [ ] Light and dark themes have been checked where relevant.
+- [ ] Keyboard focus and basic accessibility have been checked.
+- [ ] Documentation and changelog are updated when needed.
+- [ ] No unrelated generated files, secrets, or temporary files are included.
+
+## Commit message suggestions
+
+Use clear, descriptive commit messages. Conventional Commit prefixes are welcome:
+
+- `feat: add unit converter`
+- `fix: correct category navigation link`
+- `docs: explain tool registration`
+- `style: refine shared card interactions`
+- `refactor: render shared footer from site data`
+
+## Releases
+
+Toolzary uses semantic versioning. Keep `VERSION` and `package.json` in sync, update `CHANGELOG.md`, and add a `RELEASE_NOTES_vX.Y.Z.md` file for each release.

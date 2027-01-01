@@ -1,0 +1,147 @@
+/* =========================================================
+   Toolzary shared UI polish — v0.2.0
+   Shared buttons, cards, focus states and motion preferences.
+   Page-specific component colours and layouts remain intact.
+========================================================= */
+
+:where(button, input, select, textarea, a) {
+  -webkit-tap-highlight-color: transparent;
+}
+
+:where(button, .first-btn, .first-btn-outline, .second-btn,
+  .second-btn-outline, .third-btn, .search-button,
+  .search-button-small, .submit-btn, .secondary-btn,
+  .pdf-primary-button, .pdf-secondary-button, .pdf-text-button,
+  .pdf-remove-button, .pdf-merge-button, .pdf-download-button) {
+  font-family: inherit;
+  transition-property: color, background-color, border-color, box-shadow, transform, opacity;
+  transition-duration: 160ms;
+  transition-timing-function: ease;
+}
+
+:where(button, .first-btn, .first-btn-outline, .second-btn,
+  .second-btn-outline, .third-btn, .search-button,
+  .search-button-small, .submit-btn, .secondary-btn,
+  .pdf-primary-button, .pdf-secondary-button, .pdf-text-button,
+  .pdf-remove-button, .pdf-merge-button, .pdf-download-button):focus-visible,
+:where(a, input, select, textarea):focus-visible {
+  outline: 3px solid color-mix(in srgb, var(--primary, #4f46e5) 45%, transparent);
+  outline-offset: 3px;
+}
+
+:where(button, .first-btn, .first-btn-outline, .second-btn,
+  .second-btn-outline, .third-btn, .search-button,
+  .search-button-small, .submit-btn, .secondary-btn,
+  .pdf-primary-button, .pdf-secondary-button, .pdf-text-button,
+  .pdf-remove-button, .pdf-merge-button, .pdf-download-button):disabled {
+  cursor: not-allowed;
+  opacity: 0.58;
+  transform: none;
+  box-shadow: none;
+}
+
+.first-btn:hover,
+.first-btn-outline:hover,
+.second-btn:hover,
+.second-btn-outline:hover,
+.third-btn:hover,
+.search-button:hover,
+.search-button-small:hover,
+.submit-btn:hover,
+.secondary-btn:hover,
+.pdf-primary-button:hover,
+.pdf-secondary-button:hover {
+  transform: translateY(-1px);
+}
+
+.first-btn:active,
+.first-btn-outline:active,
+.second-btn:active,
+.second-btn-outline:active,
+.third-btn:active,
+.search-button:active,
+.search-button-small:active,
+.submit-btn:active,
+.secondary-btn:active,
+.pdf-primary-button:active,
+.pdf-secondary-button:active {
+  transform: translateY(0);
+}
+
+/* Tool cards: retain the existing indigo identity with a calmer hover. */
+.tool-card {
+  will-change: auto;
+  transform-style: flat;
+  perspective: none;
+  transition: transform 180ms ease, box-shadow 180ms ease, border-color 180ms ease;
+}
+
+.tool-card::after {
+  animation: none;
+  transition: opacity 180ms ease;
+}
+
+.tool-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 34px rgba(15, 23, 42, 0.12);
+}
+
+body.dark .tool-card:hover {
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.28);
+}
+
+.features .feature-card,
+.stat-card,
+.tool-info-card,
+.result-card,
+.result-box-card,
+.contact-faq-card,
+.about-feature-card,
+.about-audience-card,
+.about-process-card {
+  transition: transform 180ms ease, box-shadow 180ms ease, border-color 180ms ease;
+}
+
+.features .feature-card:hover,
+.contact-faq-card:hover {
+  transform: translateY(-3px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .tool-card,
+  .tool-card:hover,
+  .features .feature-card:hover,
+  .contact-faq-card:hover {
+    transform: none !important;
+  }
+}
+
+.about-stat-card,
+.about-visual-card {
+  transition: transform 180ms ease, box-shadow 180ms ease, border-color 180ms ease;
+}
+
+.color-btn,
+.history-btn,
+.pdf-start-over {
+  transition-property: color, background-color, border-color, box-shadow, transform, opacity;
+  transition-duration: 160ms;
+  transition-timing-function: ease;
+}
+
+.site-version {
+  display: block;
+  margin-top: 0.4rem;
+  font-size: 0.78rem;
+  letter-spacing: 0.02em;
+  opacity: 0.8;
+}

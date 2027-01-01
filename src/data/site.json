@@ -1,0 +1,111 @@
+{
+  "brand": {
+    "name": "Toolzary",
+    "tagline": "Professional online tools for everyone.",
+    "mobileTagline": "Free tools. Simple. Fast."
+  },
+  "header": {
+    "logo": "/assets/logos/logo.svg",
+    "navigation": [
+      {
+        "label": "Tools",
+        "url": "/tools/"
+      },
+      {
+        "label": "Tool Categories",
+        "url": "/tools/categories/"
+      },
+      {
+        "label": "About",
+        "url": "/about/"
+      },
+      {
+        "label": "Contact",
+        "url": "/contact/"
+      }
+    ],
+    "search": {
+      "action": "/search/",
+      "inputName": "query",
+      "placeholder": "Search tools...",
+      "buttonLabel": "Search"
+    },
+    "searchPages": [
+      "tools/age-calculator/index.html",
+      "tools/attendance-calculator/index.html",
+      "tools/grade-calculator/index.html",
+      "tools/exam-countdown/index.html",
+      "tools/pdf-merger/index.html"
+    ]
+  },
+  "footer": {
+    "social": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/itsrazakhan/toolzary",
+        "icon": "github"
+      },
+      {
+        "label": "X",
+        "url": "https://x.com/toolzary",
+        "icon": "x"
+      },
+      {
+        "label": "YouTube",
+        "url": "https://youtube.com/@toolzary",
+        "icon": "youtube"
+      }
+    ],
+    "sections": [
+      {
+        "title": "Quick Links",
+        "links": [
+          {
+            "label": "Home",
+            "url": "/"
+          },
+          {
+            "label": "About",
+            "url": "/about/"
+          },
+          {
+            "label": "Contact",
+            "url": "/contact/"
+          }
+        ]
+      },
+      {
+        "title": "Legal",
+        "links": [
+          {
+            "label": "Privacy Policy",
+            "url": "/privacy/"
+          },
+          {
+            "label": "Terms & Conditions",
+            "url": "/terms/"
+          },
+          {
+            "label": "Disclaimer",
+            "url": "/disclaimer/"
+          },
+          {
+            "label": "Cookie Policy",
+            "url": "/cookies/"
+          }
+        ]
+      },
+      {
+        "title": "Featured Tools",
+        "source": "featured-tools",
+        "limit": 6
+      },
+      {
+        "title": "Featured Categories",
+        "source": "featured-categories",
+        "limit": 6
+      }
+    ],
+    "copyrightText": "Built for safety and efficiency. All rights reserved."
+  }
+}
